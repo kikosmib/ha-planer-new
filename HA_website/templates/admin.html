@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container">
+
+<h2>👑 Admin Panel</h2>
+
+<table class="admin-table">
+<tr>
+    <th>ID</th>
+    <th>Username</th>
+    <th>Password</th>
+    <th>Actions</th>
+</tr>
+
+{% for u in users %}
+<tr>
+
+<td>{{ u.id }}</td>
+
+<!-- USERNAME EDIT -->
+<td>
+    <form method="POST" action="/change_name/{{ u.id }}">
+        <input name="new_name" value="{{ u.username }}">
+    </form>
+</td>
+
+<!-- PASSWORD EDIT -->
+<td>
+    <form method="POST" action="/set_password/{{ u.id }}">
+    <input name="new_password">
+    <button type="submit">Save</button>
+</form>
+</form>
+</td>
+
+<!-- BUTTONS IN ONE ROW -->
+<td>
+    <form method="POST" action="/delete_user/{{ u.id }}" style="display:inline;">
+        <button onclick="return confirm('Löschen?')">🗑️</button>
+    </form>
+
+    <form method="POST" action="/clear_tasks/{{ u.id }}" style="display:inline;">
+        <button onclick="return confirm('Alle Aufgaben löschen?')">🧹</button>
+    </form>
+
+    <a href="/view_tasks/{{ u.id }}">👁️</a>
+
+</td>
+
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+{% endblock %}

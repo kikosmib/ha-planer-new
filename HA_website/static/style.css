@@ -1,0 +1,155 @@
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+}
+
+/* CENTER CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    background: #111827;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+/* CARD */
+.card {
+    background: #1f2937;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* ACTION BUTTONS */
+.actions {
+    margin-top: 10px;
+}
+
+.actions a {
+    margin-right: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+/* FORM */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}body.light {
+    background: white;
+    color: black;
+}
+
+body.light nav {
+    background: #e5e7eb;
+}
+
+body.light .card {
+    background: #f3f4f6;
+    color: black;
+}
+
+.auth-box {
+    max-width: 300px;
+    margin: 100px auto;
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    background: #111827;
+    padding: 15px 30px;
+}
+
+.nav-left a, .nav-right a {
+    margin-right: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+/* ADMIN BUTTON EXTRA */
+.admin-btn {
+    background: #ef4444;
+    padding: 6px 12px;
+    border-radius: 10px;
+}
+
+.admin-btn:hover {
+    background: #dc2626;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.admin-table th, .admin-table td {
+    padding: 10px;
+    border-bottom: 1px solid #374151;
+}
+
+.admin-table button {
+    margin-right: 5px;
+    background: #374151;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.admin-table input {
+    width: 120px;
+    padding: 5px;
+    border-radius: 8px;
+    border: none;
+    background: #111827;
+    color: white;
+}
+
+.admin-table form {
+    margin: 0;
+}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container">
+
+<h2>➕ Neue Hausaufgabe</h2>
+
+<form method="POST" class="form">
+
+<input name="subject" placeholder="Fach">
+<input name="task" placeholder="Aufgabe">
+<input name="deadline" placeholder="Deadline (z.B. 20.04)">
+
+<button>Speichern</button>
+
+</form>
+
+</div>
+
+{% endblock %}

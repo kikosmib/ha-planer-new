@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hausaufgaben Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="nav">
+
+    <div class="nav-left">
+        <a href="/dashboard">📚 Home</a>
+        <a href="/add">➕ Add</a>
+        <a href="/settings">⚙️ Settings</a>
+
+        <!-- 👑 ADMIN BUTTON -->
+        {% if current_user.is_authenticated and current_user.username.lower().strip() == "kikosmib" %}
+        <a href="/admin" class="admin-btn">👑 Admin</a>
+        {% endif %}
+    </div>
+
+    <div class="nav-right">
+        <button onclick="toggleDark()">🌙</button>
+        <a href="/logout">🚪 Logout</a>
+    </div>
+
+</nav>
+
+<hr>
+
+{% block content %}{% endblock %}
+
+<script>
+function toggleDark() {
+    document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>

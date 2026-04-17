@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container">
+
+<h2>✏️ Bearbeiten</h2>
+
+<form method="POST" class="form">
+
+<input name="subject" value="{{ task.subject }}">
+<input name="task" value="{{ task.task }}">
+<input name="deadline" value="{{ task.deadline }}">
+
+<button>Update</button>
+
+</form>
+
+</div>
+
+{% endblock %}

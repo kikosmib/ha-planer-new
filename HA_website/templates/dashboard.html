@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container">
+
+<h2>📚 Deine Hausaufgaben</h2>
+
+<div class="grid">
+
+{% for t in tasks %}
+<div class="card">
+    <h3>{{ t.subject }}</h3>
+    <p>{{ t.task }}</p>
+    <small>📅 {{ t.deadline }}</small>
+
+    <div class="actions">
+        <a href="/edit/{{ t.id }}">✏️</a>
+        <a href="/delete/{{ t.id }}">🗑️</a>
+    </div>
+</div>
+{% endfor %}
+
+</div>
+
+</div>
+
+{% endblock %}
